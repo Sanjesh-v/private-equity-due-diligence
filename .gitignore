@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI cache
+*.tmp
+
+# Virtual Environments
+venv/
+.env/
+
+# VS Code
+.vscode/
+
+# Data files (optional)
+data/*.xlsx
